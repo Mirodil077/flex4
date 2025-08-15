@@ -1,0 +1,45 @@
+
+
+header{
+    gap: 500px;
+justify-content: space-around;
+    background-color: black;
+    display: flex;
+    align-items: center;
+   
+}
+nav{
+   
+    gap: 40px;
+    display: flex;
+   
+}
+a{
+    text-decoration: none;
+    color: #fff;
+}
+main h1{
+      text-align: center;
+    font-size: 88px;
+    width: 500px;
+    margin: auto;
+}
+.card{
+   
+  text-align: center;
+    background-color: #fff;
+    width: 393px;
+    height: 396px;
+}
+.imgg{
+    border-radius: 30px;
+    width: 100%;
+}
+.box{
+ 
+    gap: 70px;
+  justify-content: space-around;
+   flex-wrap: wrap;
+    display: flex;
+  
+}
